@@ -1,5 +1,5 @@
 // 我的股票 — Service Worker：快取 App 外殼，離線都開到；股價 API 唔快取
-const CACHE = 'mystocks-v2';
+const CACHE = 'mystocks-v3';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
